@@ -1,4 +1,4 @@
-let budget = 100;
+let budget = prompt("wat is uw budget");
 let product = 60;
 
 if (budget >60) {
