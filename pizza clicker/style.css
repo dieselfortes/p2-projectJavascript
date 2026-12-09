@@ -9,6 +9,13 @@ img{
     width: 250px;
     height: 250px;
 }
+
+img:hover{
+  width: 300px;
+  height: auto;
+  display: block;
+}
+
 }
 .container{
     width: 100vw;
