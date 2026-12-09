@@ -16,5 +16,6 @@ function addRedbull() {
 function resetRedbull(){
     redbull = 0
     document.getElementById("redbull").innerHTML = redbull;
+    document.getElementById("notify").innerHTML = "goed bezig";
 }
 
